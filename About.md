@@ -1,5 +1,11 @@
 About the project
 
+## Introductions
+
+- What is SQLi?
+- The SQLi Hacker Challenge Overview
+- Developer FAQ
+- Roadmap
 
 ## What is SQL Injections
 

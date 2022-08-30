@@ -1,1 +1,1 @@
-Welcome to the sql-injection-hacker-challenge wiki!
+Welcome to the SQL Injection Hacker Challenge wiki!

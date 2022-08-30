@@ -1,5 +1,6 @@
 Welcome to the **SQL Injection Hacker Challenge** wiki!
 
+:construction: This document is currently under constructions.
 
 ## Questions or need help?
 

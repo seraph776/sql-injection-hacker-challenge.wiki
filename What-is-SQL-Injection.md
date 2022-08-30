@@ -1,1 +1,1 @@
-.
+A **SQL injection** or (`SQLi`) is a type of cybersecurity attack that targets data-driven applications by inserting or `"injecting"` malicious **Structured Query Language** (`SQL`) statements in the input field of a web page. A successful `SQLi` can allow an attacker to `read` sensitive data from the database, `modify` database data (Insert/Update/Delete), `execute` administration operations on the database, or even gain `root` access to the system itself. 
